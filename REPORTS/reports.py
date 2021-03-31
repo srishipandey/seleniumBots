@@ -24,7 +24,7 @@ login_btn = driver.find_element_by_xpath('//*[@id="loginSubmit"]/button')
 login_btn.click()
 
 # ! WAIT FOR POPUP
-time.sleep(1)
+time.sleep(2)
 
 # ! ENTER PIN
 pin = driver.find_element_by_xpath('/html/body/div[3]/fieldset/input')
@@ -35,7 +35,7 @@ ok_btn = driver.find_element_by_xpath('/html/body/div[3]/div[7]/div/button')
 ok_btn.click()
 
 # ! WAIT TO LOG IN
-time.sleep(0.7)
+time.sleep(2)
 
 # ! LEFT SIDE REPORT DROPDOWN
 report_dropdown = driver.find_element_by_xpath(
@@ -43,7 +43,7 @@ report_dropdown = driver.find_element_by_xpath(
 report_dropdown.click()
 
 # ! WAIT FOR THE DROPDOWN
-time.sleep(0.7)
+time.sleep(2)
 
 # ! CLICK ALL REPORTS BTN
 all_reports_btn = driver.find_element_by_xpath(

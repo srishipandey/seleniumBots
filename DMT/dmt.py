@@ -22,7 +22,7 @@ login_btn = driver.find_element_by_xpath('//*[@id="loginSubmit"]/button')
 login_btn.click()
 
 # ! WAIT FOR POPUP
-time.sleep(1)
+time.sleep(2)
 
 # ! ENTER PIN
 pin = driver.find_element_by_xpath('/html/body/div[3]/fieldset/input')
@@ -33,7 +33,7 @@ ok_btn = driver.find_element_by_xpath('/html/body/div[3]/div[7]/div/button')
 ok_btn.click()
 
 # ! WAIT TO LOG IN
-time.sleep(0.7)
+time.sleep(2)
 
 # ! CLICK DMT BTN (MAIN)
 dmt_btn = driver.find_element_by_xpath(
