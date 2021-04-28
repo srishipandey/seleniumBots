@@ -1,5 +1,7 @@
 from selenium import webdriver
 import time
+from selenium.webdriver.common.action_chains import ActionChains
+from selenium.webdriver.common.keys import Keys
 
 # ! LOCATE THE WEBDRIVER AND ENTER THE LINK
 
@@ -33,7 +35,12 @@ ok_btn = driver.find_element_by_xpath('/html/body/div[3]/div[7]/div/button')
 ok_btn.click()
 
 # ! WAIT TO LOG IN
-time.sleep(2)
+time.sleep(7)
+
+# ! CLOSE THE POPUP
+action = ActionChains(driver)
+action.click(driver.find_element_by_xpath(
+    '//*[@id="notificationModal0"]/div/div/div[1]/button')).perform()
 
 # ! CLICK DMT BTN (MAIN)
 dmt_btn = driver.find_element_by_xpath(

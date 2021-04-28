@@ -1,7 +1,8 @@
 from selenium import webdriver
-from selenium.webdriver.common.keys import Keys
 import time
 from datetime import date
+from selenium.webdriver.common.action_chains import ActionChains
+from selenium.webdriver.common.keys import Keys
 
 # ! LOCATE THE WEBDRIVER AND ENTER THE LINK
 
@@ -35,7 +36,12 @@ ok_btn = driver.find_element_by_xpath('/html/body/div[3]/div[7]/div/button')
 ok_btn.click()
 
 # ! WAIT TO LOG IN
-time.sleep(2)
+time.sleep(7)
+
+# ! CLOSE THE POPUP
+action = ActionChains(driver)
+action.click(driver.find_element_by_xpath(
+    '//*[@id="notificationModal0"]/div/div/div[1]/button')).perform()
 
 # ! LEFT SIDE REPORT DROPDOWN
 report_dropdown = driver.find_element_by_xpath(
@@ -53,12 +59,6 @@ all_reports_btn.click()
 # ! CLICK DMT BTN
 dmt_btn = driver.find_element_by_xpath('//*[@id="service"]/option[3]')
 dmt_btn.click()
-
-# ! FINDING TODAYS DATE
-# today = date.today()
-
-# d1 = today.strftime(r"%d/%m/%Y")
-# print("d1 =", d1)
 
 # ! GET VALUE OF "DATE TO"
 date_to = driver.find_element_by_xpath(
