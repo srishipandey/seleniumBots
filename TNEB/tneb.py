@@ -5,7 +5,6 @@ import time
 
 chrome_driver = r"C:\Program Files\chromedriver\chromedriver.exe"
 driver = webdriver.Chrome(chrome_driver)
-driver.implicitly_wait(30)
 driver.get("https://www.tnebnet.org/atm/login")
 
 driver.maximize_window()
@@ -18,3 +17,11 @@ password.send_keys("yemmy1973")
 
 login = driver.find_element_by_xpath(
     '//*[@id="lin"]/table/tbody/tr/td[1]/table/tbody/tr[6]/td/input').click()
+
+time.sleep(1)
+
+add_num = driver.find_element_by_xpath(
+    '//*[@id="header1"]/div/table/tbody/tr[3]/td/label/a[7]').click()
+
+region = driver.find_element_by_xpath(
+    '//*[@id="form:j_idt111"]/span').click()
