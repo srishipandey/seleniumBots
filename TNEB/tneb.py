@@ -25,3 +25,6 @@ add_num = driver.find_element_by_xpath(
 
 region = driver.find_element_by_xpath(
     '//*[@id="form:j_idt111"]/span').click()
+
+# ! SUCCESS
+print("Success!")

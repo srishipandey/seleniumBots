@@ -1,7 +1,7 @@
 from selenium import webdriver
 import time
 from datetime import date
-from selenium.webdriver.common.action_chains import ActionChains
+# from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.common.keys import Keys
 
 # ! LOCATE THE WEBDRIVER AND ENTER THE LINK
@@ -36,12 +36,12 @@ ok_btn = driver.find_element_by_xpath('/html/body/div[3]/div[7]/div/button')
 ok_btn.click()
 
 # ! WAIT TO LOG IN
-time.sleep(7)
+time.sleep(2)
 
-# ! CLOSE THE POPUP
-action = ActionChains(driver)
-action.click(driver.find_element_by_xpath(
-    '//*[@id="notificationModal0"]/div/div/div[1]/button')).perform()
+# # ! CLOSE THE POPUP
+# action = ActionChains(driver)
+# action.click(driver.find_element_by_xpath(
+#     '//*[@id="notificationModal0"]/div/div/div[1]/button')).perform()
 
 # ! LEFT SIDE REPORT DROPDOWN
 report_dropdown = driver.find_element_by_xpath(
@@ -84,3 +84,6 @@ filter_btn.click()
 excel_btn = driver.find_element_by_xpath(
     '//*[@id="example1_wrapper"]/div[1]/div[1]/div/button[2]')
 excel_btn.click()
+
+# ! SUCCESS
+print("Success!")
