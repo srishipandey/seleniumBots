@@ -76,7 +76,7 @@ success.click()
 
 # ! CLICK ON FILTER
 filter_btn = driver.find_element_by_xpath(
-    '/html/body/div[1]/div[2]/div[2]/div/div/div/div/div[1]/form/div[11]/button')
+    '/html/body/div[1]/div[1]/div[2]/div/div/div/div/div[1]/form/div[11]/button')
 filter_btn.click()
 
 

@@ -44,12 +44,12 @@ time.sleep(2)
 
 # ! CLICK DMT BTN (MAIN)
 dmt_btn = driver.find_element_by_xpath(
-    '//*[@id="dashboardArea"]/div/div[1]/div[4]/a/div/div/span[1]')
+    '//*[@id="dashboardArea"]/div/div[2]/div[4]/a')
 dmt_btn.click()
 
 # ! CLICK ON INPUT
 click_mobile_input = driver.find_element_by_xpath(
-    '/html/body/div/div[2]/div[2]/div/div[2]/div/div/form/div[1]/div/div/input')
+    '/html/body/div/div[1]/div[2]/div/div/div/div/form/div[1]/div/div/input')
 click_mobile_input.click()
 
 # ! SUCCESS
