@@ -5,7 +5,7 @@ import time
 
 chrome_driver = r"C:\Program Files\chromedriver\chromedriver.exe"
 driver = webdriver.Chrome(chrome_driver)
-driver.get("https://www.tnebnet.org/atm/login")
+driver.get("https://www.tnebnet.org/awp/login;jsessionid=+qAwVwK45he-4Vn7JgltEuYC")
 
 driver.maximize_window()
 
