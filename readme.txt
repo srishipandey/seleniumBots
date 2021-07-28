@@ -1,1 +1,2 @@
-Copy the 'chromedriver' folder to "C:\Program Files\"
+Copy the 'chromedriver' folder to
+chrome_driver = r"C:\Program Files\chromedriver\chromedriver.exe"

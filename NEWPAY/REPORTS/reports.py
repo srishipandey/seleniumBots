@@ -6,7 +6,7 @@ from selenium.webdriver.common.keys import Keys
 
 # ! LOCATE THE WEBDRIVER AND ENTER THE LINK
 
-chrome_driver = r"C:\Program Files\chromedriver\chromedriver.exe"
+chrome_driver = r"E:\chromedriver\chromedriver.exe"
 driver = webdriver.Chrome(chrome_driver)
 driver.get("https://newpay.co.in/login.php")
 
