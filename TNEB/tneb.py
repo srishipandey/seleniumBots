@@ -3,7 +3,8 @@ import time
 
 # ! LOCATE THE WEBDRIVER AND ENTER THE LINK
 
-chrome_driver = r"E:\chromedriver\chromedriver.exe"
+# chrome_driver = r"E:\chromedriver\chromedriver.exe"
+chrome_driver = r"C:\chromedriver\chromedriver.exe"
 driver = webdriver.Chrome(chrome_driver)
 driver.get("https://www.tnebnet.org/awp/login;jsessionid=+qAwVwK45he-4Vn7JgltEuYC")
 
